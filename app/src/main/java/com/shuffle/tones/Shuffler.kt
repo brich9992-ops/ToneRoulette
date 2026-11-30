@@ -58,7 +58,7 @@ object Shuffler {
         val last = Store.lastId(ctx, kind)
         if (list.size > 1) list = list.filter { it.id != last }
         // Hearted tones come up 3x as often.
-        val total = list.sumOf { if (it.fav) 3 else 1 }
+        val total = list.fold(0) { acc, t -> acc + (if (t.fav) 3 else 1) }
         var r = Random.nextInt(total)
         var pick = list.last()
         for (t in list) {
