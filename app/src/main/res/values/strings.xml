@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">ToneRoulette</string>
+    <string name="tile_label">Spin tones</string>
+</resources>

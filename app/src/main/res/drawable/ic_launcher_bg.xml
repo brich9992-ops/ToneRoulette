@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:fillColor="#FF1A1033" android:pathData="M0,0h108v108h-108z" />
+    <!-- roulette wedges -->
+    <path android:fillColor="#FFFF3D8B" android:pathData="M54,54 L54,6 A48,48 0 0,1 95.6,30 Z" />
+    <path android:fillColor="#FF8A4FFF" android:pathData="M54,54 L95.6,30 A48,48 0 0,1 95.6,78 Z" />
+    <path android:fillColor="#FF27E1E8" android:pathData="M54,54 L95.6,78 A48,48 0 0,1 54,102 Z" />
+    <path android:fillColor="#FFB6FF3B" android:pathData="M54,54 L54,102 A48,48 0 0,1 12.4,78 Z" />
+    <path android:fillColor="#FFFF9F1C" android:pathData="M54,54 L12.4,78 A48,48 0 0,1 12.4,30 Z" />
+    <path android:fillColor="#FF4D7CFF" android:pathData="M54,54 L12.4,30 A48,48 0 0,1 54,6 Z" />
+    <path android:fillColor="#FF0E0B1A" android:pathData="M54,54m-22,0a22,22 0 1,0 44,0a22,22 0 1,0 -44,0" />
+</vector>
